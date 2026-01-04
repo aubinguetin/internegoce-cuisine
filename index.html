@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="INTER-NÉGOCES - Service Traiteur, Location de Salle et Décoration au Burkina Faso. Nous vous accompagnons dans l'organisation de vos événements.">
+    <title>INTER-NÉGOCES | Service Traiteur - Location de Salle - Décoration</title>
+    <link rel="stylesheet" href="styles.css?v=7">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@19.5.6/build/css/intlTelInput.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Section Hero -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-logo">
+                <img src="internegoce.svg?v=6" alt="INTER-NÉGOCES Logo">
+            </div>
+            <p class="hero-tagline">Votre partenaire événementiel au Burkina Faso</p>
+        </div>
+    </section>
+
+    <!-- Section Formulaire -->
+    <section class="form-section" id="contact">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2 class="form-title">Demandez Votre Devis Gratuit</h2>
+                </div>
+
+                <form id="quoteForm" class="quote-form">
+                    <!-- Informations personnelles -->
+                    <div class="form-section-group">
+                        <h3 class="form-section-title">📋 Vos coordonnées</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nom complet *</label>
+                                <input type="text" id="name" name="name" required placeholder="Ex: Jean Ouedraogo">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Téléphone / WhatsApp *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email (optionnel)</label>
+                            <input type="email" id="email" name="email" placeholder="Ex: jean@email.com">
+                        </div>
+                    </div>
+
+                    <!-- Détails de l'événement -->
+                    <div class="form-section-group">
+                        <h3 class="form-section-title">🎉 Votre événement</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="eventType">Type d'événement *</label>
+                                <select id="eventType" name="eventType" required>
+                                    <option value="">Sélectionnez...</option>
+                                    <option value="mariage">Mariage</option>
+                                    <option value="bapteme">Baptême</option>
+                                    <option value="anniversaire">Anniversaire</option>
+                                    <option value="entreprise">Événement d'entreprise</option>
+                                    <option value="reunion">Réunion / Conférence</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="eventDate">Date souhaitée *</label>
+                                <input type="date" id="eventDate" name="eventDate" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guests">Nombre d'invités *</label>
+                                <input type="number" id="guests" name="guests" required min="1" placeholder="Ex: 50">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="location">Ville / Lieu</label>
+                                <input type="text" id="location" name="location" placeholder="Ex: Ouagadougou">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Services souhaités -->
+                    <div class="form-section-group">
+                        <h3 class="form-section-title">✨ Services souhaités *</h3>
+                        
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="services" value="traiteur" id="traiteur">
+                                <span class="checkbox-custom"></span>
+                                <span class="checkbox-text">
+                                    <strong>🍽️ Service Traiteur</strong>
+                                    <small>Repas personnalisé pour vos invités</small>
+                                </span>
+                            </label>
+                            
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="services" value="decoration" id="decoration">
+                                <span class="checkbox-custom"></span>
+                                <span class="checkbox-text">
+                                    <strong>🎨 Décoration</strong>
+                                    <small>Décoration sur mesure</small>
+                                </span>
+                            </label>
+                            <div class="suboptions" id="decoration-suboptions" style="display: none; margin-left: 2.5rem; margin-top: 0.5rem;">
+                                <label style="display: block; margin-bottom: 0.5rem; font-size: 0.9rem;">
+                                    Nombre de personnes (optionnel)
+                                </label>
+                                <input type="number" id="decoration-people" name="decoration-people" min="1" placeholder="Ex: 50" style="padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px; width: 150px;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Détails supplémentaires -->
+                    <div class="form-section-group">
+                        <h3 class="form-section-title">💬 Décrivez vos besoins (optionnel)</h3>
+                        
+                        <div class="form-group">
+                            <label for="details">Détails de votre demande</label>
+                            <textarea id="details" name="details" rows="5" placeholder="Parlez-nous de votre projet : préférences particulières, questions..."></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Bouton submit -->
+                    <button type="submit" class="btn-submit">
+                        <span class="btn-submit-text">📨 Envoyer ma demande de devis</span>
+                        <span class="btn-submit-loader" style="display: none;">Envoi en cours...</span>
+                    </button>
+                </form>
+
+                <!-- Message de succès -->
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="success-icon">✓</div>
+                    <h3>Merci pour votre demande !</h3>
+                    <p>Veuillez confirmer l'envoi du message WhatsApp qui vient de s'ouvrir pour que nous puissions traiter votre demande de devis.</p>
+                    <div class="success-actions">
+                        <button onclick="location.reload()" class="btn btn-secondary">Nouvelle demande</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bouton retour en haut -->
+    <button class="scroll-top" id="scrollTop" aria-label="Retour en haut">
+        ↑
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@19.5.6/build/js/intlTelInput.min.js"></script>
+    <script src="script.js?v=2"></script>
+</body>
+</html>
